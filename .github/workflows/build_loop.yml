@@ -241,7 +241,7 @@ jobs:
             https://raw.githubusercontent.com/loopandlearn/lnl-scripts/main/CustomizationSelect.sh \
             --output "$RUNNER_TEMP/CustomizationSelect.sh"
           /bin/bash "$RUNNER_TEMP/CustomizationSelect.sh" \
-            cgm_sensor_notes profiles remote_carb_edit meal_week now_line low_carb_limit
+            cgm_sensor_notes profiles remote_carb_edit meal_week now_line low_carb_limit override_sens
 
       # Patch Fastlane Match to not print tables
       - name: Patch Match Tables
